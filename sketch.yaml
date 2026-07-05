@@ -1,0 +1,11 @@
+profiles:
+  crowpanel:
+    fqbn: esp32:esp32:esp32s3:UploadSpeed=115200,CDCOnBoot=cdc,PartitionScheme=huge_app,PSRAM=opi
+    platforms:
+      - platform: esp32:esp32 (2.0.14)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    libraries:
+      - lvgl (8.3.3)
+      - ArduinoJson
+default_profile: crowpanel
+
